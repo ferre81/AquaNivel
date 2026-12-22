@@ -44,3 +44,8 @@ Además, se realizaron pruebas físicas del prototipo para comprobar la lectura 
 - Las mediciones pueden verse afectadas por las condiciones de la superficie del agua y la orientación del sensor.
 - El sistema genera alertas, pero no controla automáticamente el llenado ni el vaciado del depósito.
 - Para un uso permanente se requiere proteger los componentes electrónicos de la humedad y las salpicaduras.
+- 
+- ## 6. Video demostrativo
+
+En el siguiente enlace se puede visualizar el funcionamiento
+del prototipo AquaNivel implementado en Raspberry Pi.
